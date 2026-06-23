@@ -124,7 +124,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Detect citation-bearing changes
         id: changes
-        uses: dorny/paths-filter@v3
+        uses: dorny/paths-filter@v4
         with:
           filters: |
             cite:
